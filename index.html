@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - IBM SkillsBuild Project</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['"IBM Plex Sans"', 'sans-serif'] },
+                    colors: {
+                        ibm: { blue: '#0f62fe', dark: '#161616', gray: '#f4f4f4', hover: '#0353e9', tag: '#e0f6ff' }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-ibm-dark flex flex-col min-h-screen font-sans">
+
+    <header class="flex justify-between items-center py-0 px-6 md:px-5 border-b border-gray-200 bg-white sticky top-0 z-50">
+        <img src="img/Partner-logo-_-IBM.webp" alt="IBM Logo" class="h-20 w-auto">
+        <nav class="hidden lg:flex gap-8 text-[0.95rem]">
+            <a href="index.html" class="text-ibm-blue font-bold transition">Home</a>
+            <a href="biodata.html" class="hover:text-ibm-blue transition">Biodata</a>
+            <a href="contact_us.html" class="hover:text-ibm-blue transition">Contact Us</a>
+            <a href="posts.html" class="hover:text-ibm-blue transition">Posts</a>
+            <a href="freepage.html" class="hover:text-ibm-blue transition">Free Page</a>
+        </nav>
+        <div class="flex items-center gap-4">
+            <div class="hidden md:flex items-center gap-4">
+                <a href="#" class="text-black hover:text-ibm-blue">Log in</a>
+                <a href="#" class="bg-ibm-blue text-white px-3 py-1.5 rounded-[4px] hover:bg-ibm-hover transition">Sign up</a>
+            </div>
+            <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="lg:hidden p-2 text-ibm-dark">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white border-b border-gray-200 shadow-lg lg:hidden flex flex-col p-4 gap-4 z-50">
+            <a href="index.html" class="font-bold text-ibm-blue py-2">Home</a>
+            <a href="biodata.html" class="py-2 hover:bg-gray-50">Biodata</a>
+            <a href="contact_us.html" class="py-2 hover:bg-gray-50">Contact Us</a>
+            <a href="posts.html" class="py-2 hover:bg-gray-50">Posts</a>
+            <a href="freepage.html" class="py-2 hover:bg-gray-50">Free Page</a>
+        </div>
+    </header>
+
+<main class="flex-grow">
+    <div class="flex flex-col md:flex-row items-center justify-between max-w-[1440px] mr-auto">
+        <div class="w-full md:w-1/2 p-10 md:py-16 md:pr-16 md:pl-8">
+            <h3 class="text-[2.5rem] md:text-[3rem] font-normal leading-none mb-4">
+                <a href="#" class="text-ibm-blue flex items-baseline gap-2">
+                    IBM SkillsBuild 
+                    <span class="text-2xl transform translate-y-[-4px]"></span> &#x21B7;
+                </a>
+            </h3>
+            <h1 class="text-[1.8rem] md:text-[2.5rem] font-light leading-[1.2] text-gray-900 mb-10 md:mb-16">
+                Power your future in tech with job skills, courses, and credentials—for free.
+            </h1>
+            <div class="resources">
+    <h4 class="text-[0.9rem] font-bold text-gray-900 mb-4">Explore resources for:</h4>
+    <div class="flex flex-col gap-3">
+        <a href="https://unai.edu" target="_blank" class="text-ibm-blue text-[1.4rem] md:text-[1.6rem] hover:underline flex items-center gap-3 font-normal">
+            Unai.edu <span class="text-2xl">→</span>
+        </a>
+
+        <a href="https://fti.unai.edu" target="_blank" class="text-ibm-blue text-[1.4rem] md:text-[1.6rem] hover:underline flex items-center gap-3 font-normal">
+            FTI UNAI <span class="text-2xl">→</span>
+        </a>
+
+        <a href="https://simbolonjeff.web.id" target="_blank" class="text-ibm-blue text-[1.4rem] md:text-[1.6rem] hover:underline flex items-center gap-3 font-normal">
+            My Website <span class="text-2xl">→</span>
+        </a>
+    </div>
+</div>
+        </div>
+        <div class="w-full md:w-1/2 relative right-5">
+            <img src="img/image_skills.webp" alt="Skill-web" class="w-full h-auto object-cover rounded-[1px]">
+        </div>        
+    </div>
+</main>
+
+<div class="flex flex-col md:flex-row items-start justify-between max-w-[1440px] mr-auto mt-16 gap-10">
+    
+    <div class="w-full md:w-1/4 p-10 md:p-0 md:pl-8">
+        <h2 class="text-[16px] font-bold text-[#333]">Featured news</h2>
+    </div>
+
+    <div class="w-full md:w-3/4 grid grid-cols-1 md:grid-cols-3 gap-6 pr-10 md:pr-5">
+        
+        <div class="bg-ibm-gray flex flex-col h-full group hover:bg-[#e5e5e5] transition duration-300 cursor-pointer">
+            <img src="img/Focused_Developer_coding.webp" class="w-full h-[240px] object-cover" alt="Coding">
+            <div class="p-4 flex flex-col flex-grow">
+                <p class="text-[#666] text-sm mt-2 mb-1">IBM Newsroom</p>
+                <h3 class="text-[18px] text-[#161616] leading-[1.4] mb-8 font-semibold">IBM is equipping the next generation of student developers</h3>
+                <div class="mt-auto text-ibm-blue text-xl group-hover:translate-x-2 transition-transform">&rarr;</div>
+            </div>
+        </div>
+
+        <div class="bg-ibm-gray flex flex-col h-full group hover:bg-[#e5e5e5] transition duration-300 cursor-pointer">
+            <img src="img/Person_working_on_computer.webp" class="w-full h-[240px] object-cover" alt="AI">
+            <div class="p-4 flex flex-col flex-grow">
+                <p class="text-[#666] text-sm mt-2 mb-1">IBM Newsroom</p>
+                <h3 class="text-[18px] text-[#161616] leading-[1.4] mb-8 font-semibold">IBM committed to training 2 million people in AI</h3>
+                <div class="mt-auto text-ibm-blue text-xl group-hover:translate-x-2 transition-transform">&rarr;</div>
+            </div>
+        </div>
+
+        <div class="bg-ibm-gray flex flex-col h-full group hover:bg-[#e5e5e5] transition duration-300 cursor-pointer">
+            <img src="img/P-TECH-Taiwan_wp.webp" class="w-full h-[240px] object-cover" alt="Global">
+            <div class="p-4 flex flex-col flex-grow">
+                <p class="text-[#666] text-sm mt-2 mb-1">IBM Newsroom</p>
+                <h3 class="text-[18px] text-[#161616] leading-[1.4] mb-8 font-semibold">IBM commits to re-skilling 30 million people globally</h3>
+                <div class="mt-auto text-ibm-blue text-xl group-hover:translate-x-2 transition-transform">&rarr;</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+        <div class="flex flex-col md:flex-row items-start justify-between max-w-[1440px] mr-auto mt-16 gap-10">
+    
+    <div class="w-full md:w-1/4 p-10 md:p-0 md:pl-8">
+        <h2 class="text-[16px] font-bold text-[#333]">Featured events</h2>
+    </div>
+
+    <div class="w-full md:w-3/4 grid grid-cols-1 md:grid-cols-3 gap-6 pr-10 md:pr-5">
+        
+        <article class="bg-ibm-gray p-6 flex flex-col h-full box-border hover:shadow-lg transition">
+            <div class="flex flex-wrap gap-2 mb-5">
+                <span class="bg-ibm-tag text-ibm-blue text-[12px] font-normal px-3 py-1 rounded-full">For adult learners</span>
+                <span class="bg-ibm-tag text-ibm-blue text-[12px] font-normal px-3 py-1 rounded-full">For college students</span>
+            </div>
+            <h3 class="text-[20px] font-normal text-[#161616] leading-[1.4] mb-8">AI Era Career Readiness</h3>
+            <div class="text-[14px] text-[#161616] leading-[1.6] mb-8">
+                <p>Type: Virtual</p>
+                <p>Date: December 8, 2025</p>
+                <p>Time: Multi-day</p>
+                <p>Language: English</p>
+            </div>
+            <a href="#" class="text-ibm-blue text-[16px] font-normal mt-auto flex items-center gap-2 hover:underline">Register &rarr;</a>
+        </article>
+
+        <article class="bg-ibm-gray p-6 flex flex-col h-full box-border hover:shadow-lg transition">
+            <div class="flex flex-wrap gap-2 mb-5">
+                <span class="bg-ibm-tag text-ibm-blue text-[12px] font-normal px-3 py-1 rounded-full">For adult learners</span>
+                <span class="bg-ibm-tag text-ibm-blue text-[12px] font-normal px-3 py-1 rounded-full">For college students</span>
+            </div>
+            <h3 class="text-[20px] font-normal text-[#161616] leading-[1.4] mb-8">Artificial Intelligence Fundamentals</h3>
+            <div class="text-[14px] text-[#161616] leading-[1.6] mb-8">
+                <p>Type: Virtual</p>
+                <p>Date: December 29, 2025</p>
+                <p>Time: Multi-day</p>
+                <p>Language: English</p>
+            </div>
+            <a href="#" class="text-ibm-blue text-[16px] font-normal mt-auto flex items-center gap-2 hover:underline">Register &rarr;</a>
+        </article>
+
+        <article class="bg-ibm-gray p-6 flex flex-col h-full box-border hover:shadow-lg transition">
+            <div class="flex flex-wrap gap-2 mb-5">
+                <span class="bg-ibm-tag text-ibm-blue text-[12px] font-normal px-3 py-1 rounded-full">For adult learners</span>
+                <span class="bg-ibm-tag text-ibm-blue text-[12px] font-normal px-3 py-1 rounded-full">For college students</span>
+            </div>
+            <h3 class="text-[20px] font-normal text-[#161616] leading-[1.4] mb-8">AI Skills Accelerator</h3>
+            <div class="text-[14px] text-[#161616] leading-[1.6] mb-8">
+                <p>Type: Virtual</p>
+                <p>Date: January 5, 2026</p>
+                <p>Time: Multi-day</p>
+                <p>Language: English</p>
+            </div>
+            <a href="#" class="text-ibm-blue text-[16px] font-normal mt-auto flex items-center gap-2 hover:underline">Register &rarr;</a>
+        </article>
+
+        <article class="bg-ibm-gray p-6 flex flex-col justify-between h-[200px] box-border cursor-pointer hover:bg-[#e0e0e0] transition">
+            <h3 class="text-[20px] font-normal text-[#161616]">View all events</h3>
+            <div class="text-ibm-blue text-[24px]">&rarr;</div>
+        </article>       
+    </div>
+</div>
+
+        <section class="border-t border-gray-200 bg-white py-12 w-full">
+    
+    <div class="w-full max-w-[1440px] mr-auto">
+        
+        <div class="px-6 md:px-0 md:pl-16 mb-12">
+            <h2 class="text-[1.1rem] md:text-[1.25rem] font-semibold text-ibm-dark max-w-md leading-snug">
+                Content and technology you can trust, backed by experts.
+            </h2>
+        </div>
+
+        <div class="px-6 md:px-16">
+            
+            <div id="page-1" class="flex flex-wrap items-center justify-between gap-4 md:gap-8 w-full max-w-7xl mx-auto transition-all duration-300">
+                 <img src="img/Partner-logo-_-IBM.webp" alt="IBM" class="h-12 md:h-24 lg:h-28 w-auto object-contain">
+                 <img src="img/Partner-logo-_-Red-Hat.webp" alt="Red Hat" class="h-12 md:h-24 lg:h-28 w-auto object-contain">
+                 <img src="img/Partner-logo-_-CompTIA.webp" alt="CompTIA" class="h-12 md:h-24 lg:h-28 w-auto object-contain">
+                 <img src="img/Cisco-Partner-logo.webp" alt="Cisco" class="h-12 md:h-24 lg:h-28 w-auto object-contain">
+            </div>
+
+            <div id="page-2" class="hidden flex-wrap items-center justify-between gap-4 md:gap-8 w-full max-w-7xl mx-auto transition-all duration-300">
+                 <img src="img/Partner-logo-_-Fortinet.webp" alt="Fortinet" class="h-12 md:h-24 lg:h-28 w-auto object-contain">
+                 <img src="img/Partner-logo-_-IPMA.webp" alt="IPMA" class="h-12 md:h-24 lg:h-28 w-auto object-contain">
+                 <img src="img/Partner-logo-_-Udemy_Biz-2.webp" alt="Udemy Business" class="h-12 md:h-24 lg:h-28 w-auto object-contain">
+                 <img src="img/Partner-logo-_-Coursera.webp" alt="Coursera" class="h-12 md:h-24 lg:h-28 w-auto object-contain">
+            </div>
+
+            <div id="page-3" class="hidden flex-wrap items-center justify-between gap-4 md:gap-8 w-full max-w-7xl mx-auto transition-all duration-300">
+                 <img src="img/Partner-logo-_-Open-University.webp" alt="The Open University" class="h-12 md:h-24 lg:h-28 w-auto object-contain">
+                 <img src="img/Partner-logo-_-Jones-Day.webp" alt="Jones Day" class="h-12 md:h-24 lg:h-28 w-auto object-contain">
+                 <img src="img/Partner-logo-_-Credly.webp" alt="Credly" class="h-12 md:h-24 lg:h-28 w-auto object-contain">
+                 <img src="img/Partner-logo-_-Adobe.webp" alt="Adobe" class="h-12 md:h-24 lg:h-28 w-auto object-contain">
+            </div>
+
+            <div id="page-4" class="hidden flex-wrap items-center justify-between gap-4 md:gap-8 w-full max-w-7xl mx-auto transition-all duration-300">
+                 <img src="img/Partner-logo-_-I-Am-A-Scientist.webp" alt="I AM A SCIENTIST" class="h-12 md:h-24 lg:h-28 w-auto object-contain">
+                 <img src="img/Partner-logo-_-ISTE.webp" alt="ISTE" class="h-12 md:h-24 lg:h-28 w-auto object-contain">
+                 <img src="img/Partner-logo-_-MindSpark.webp" alt="MindSpark" class="h-12 md:h-24 lg:h-28 w-auto object-contain">
+                 <img src="img/Partner-logo-_-NAF.webp" alt="NAF Be Future Ready" class="h-12 md:h-24 lg:h-28 w-auto object-contain">
+            </div>
+
+            <div class="w-full max-w-7xl mx-auto flex justify-end items-center gap-6 pt-5">
+                <button id="btn-prev" onclick="changePage(-1)" class="w-12 h-12 border border-gray-300 text-gray-400 flex items-center justify-center disabled:opacity-50 transition cursor-not-allowed" disabled>
+                    <i data-lucide="chevron-left" class="w-6 h-6"></i>
+                </button>
+                
+                <span id="indicator-count" class="text-sm font-medium text-gray-600">1 / 4</span>
+                
+                <button id="btn-next" onclick="changePage(1)" class="w-12 h-12 border border-ibm-blue text-ibm-blue flex items-center justify-center hover:bg-ibm-blue hover:text-white transition duration-300">
+                    <i data-lucide="chevron-right" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <footer class="bg-ibm-dark text-white py-12 text-[14px]">
+        <div class="w-[90%] max-w-[1300px] mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-start mb-12">
+                <img src="img/Partner-logo-_-IBM.webp" alt="IBM" class="h-20 w-auto mb-2 md:mb-0 brightness-0 invert">
+                <div class="w-full md:w-auto">
+                    <select class="bg-ibm-dark text-white border border-[#525252] py-3 px-4 w-full md:w-[250px] text-[14px] appearance-none hover:bg-[#262626] cursor-pointer">
+                        <option value="en">Select Language</option>
+                        <option value="id">Bahasa Indonesia</option>
+                        <option value="es">Español</option>
+                    </select>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-8 mb-12">
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="font-bold text-white mb-4">For high school students</h3>
+                        <ul class="space-y-3 text-gray-300">
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">Overview</a></li>
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">Explore learning</a></li>
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">Digital credentials</a></li>
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">Try it before you register</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white mb-4">For college students</h3>
+                        <ul class="space-y-3 text-gray-300">
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">Overview</a></li>
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">Course catalog</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="font-bold text-white mb-4">For adult learners</h3>
+                        <ul class="space-y-3 text-gray-300">
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">Overview</a></li>
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">Explore learning</a></li>
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">Digital credentials</a></li>
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">Try it before you register</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white mb-4">For high school educators</h3>
+                        <ul class="space-y-3 text-gray-300">
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">Overview</a></li>
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">Teacher toolkit</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white mb-4">For college educators</h3>
+                        <ul class="space-y-3 text-gray-300">
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">Overview</a></li>
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">Course catalog</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="font-bold text-white mb-4">For organizations</h3>
+                        <ul class="space-y-3 text-gray-300">
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">Supporting high school students</a></li>
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">Supporting college students</a></li>
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">Supporting adult learners</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white mb-4">About IBM SkillsBuild</h3>
+                        <ul class="space-y-3 text-gray-300">
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">Homepage</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white mb-4">Support</h3>
+                        <ul class="space-y-3 text-gray-300">
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">FAQ</a></li>
+                            <li><a href="#" class="hover:text-ibm-blue hover:underline">Contact us</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-t border-[#393939] mb-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 text-sm text-gray-300">
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-ibm-blue hover:underline">Contact</a></li>
+                    <li><a href="#" class="hover:text-ibm-blue hover:underline">Privacy</a></li>
+                </ul>
+                <ul class="space-y-2">
+                    <li><a href="#" class="hover:text-ibm-blue hover:underline">Terms of use for students and educators</a></li>
+                    <li><a href="#" class="hover:text-ibm-blue hover:underline">Terms of use for adult learners</a></li>
+                </ul>
+                <ul class="space-y-2 md:col-span-2">
+                    <li><a href="#" class="hover:text-ibm-blue hover:underline">Accessibility</a></li>
+                    <li><a href="#" class="hover:text-ibm-blue hover:underline">Security and Standards</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        lucide.createIcons();
+
+        let currentPage = 1;
+        const totalPages = 4; 
+
+        function changePage(direction) {
+            let nextPage = currentPage + direction;
+
+            if (nextPage > totalPages) nextPage = totalPages;
+            
+            if (nextPage < 1) nextPage = 1;
+
+            updateCarousel(nextPage);
+        }
+
+        function updateCarousel(page) {
+            currentPage = page;
+
+            document.querySelectorAll('[id^="page-"]').forEach(el => {
+                el.classList.add('hidden');
+                el.classList.remove('flex');
+            });
+
+            const activePage = document.getElementById(`page-${page}`);
+            if (activePage) {
+                activePage.classList.remove('hidden');
+                activePage.classList.add('flex');
+            }
+
+            const indicator = document.getElementById('indicator-count');
+            if(indicator) {
+                indicator.innerText = `${page} / ${totalPages}`;
+            }
+
+            const btnPrev = document.getElementById('btn-prev');
+            if (page === 1) {
+                btnPrev.disabled = true;
+                btnPrev.classList.remove('border-ibm-blue', 'text-ibm-blue', 'hover:bg-ibm-blue', 'hover:text-white', 'cursor-pointer');
+                btnPrev.classList.add('border-gray-300', 'text-gray-400', 'cursor-not-allowed');
+            } else {
+                btnPrev.disabled = false;
+                btnPrev.classList.add('border-ibm-blue', 'text-ibm-blue', 'hover:bg-ibm-blue', 'hover:text-white', 'cursor-pointer');
+                btnPrev.classList.remove('border-gray-300', 'text-gray-400', 'cursor-not-allowed');
+            }
+
+            const btnNext = document.getElementById('btn-next');
+            if (page === totalPages) {
+                btnNext.disabled = true;
+                btnNext.classList.remove('border-ibm-blue', 'text-ibm-blue', 'hover:bg-ibm-blue', 'hover:text-white', 'cursor-pointer');
+                btnNext.classList.add('border-gray-300', 'text-gray-400', 'cursor-not-allowed');
+            } else {
+                btnNext.disabled = false;
+                btnNext.classList.add('border-ibm-blue', 'text-ibm-blue', 'hover:bg-ibm-blue', 'hover:text-white', 'cursor-pointer');
+                btnNext.classList.remove('border-gray-300', 'text-gray-400', 'cursor-not-allowed');
+            }
+        }
+    </script>
+</body>
+</html>

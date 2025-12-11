@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - IBM SkillsBuild Project</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['"IBM Plex Sans"', 'sans-serif'] },
+                    colors: {
+                        ibm: { blue: '#0f62fe', dark: '#161616', gray: '#f4f4f4', hover: '#0353e9', tag: '#e0f6ff' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>.ibm-input:focus { outline: 2px solid #0f62fe; outline-offset: 2px; }</style>
+</head>
+<body class="bg-white text-ibm-dark flex flex-col min-h-screen">
+
+    <header class="flex justify-between items-center py-0 px-6 md:px-10 border-b border-gray-200 bg-white sticky top-0 z-50">
+        <img src="img/Partner-logo-_-IBM.webp" alt="IBM Logo" class="h-20 w-auto">
+        <nav class="hidden lg:flex gap-8 text-[0.95rem]">
+            <a href="index.html" class="hover:text-ibm-blue transition">Home</a>
+            <a href="biodata.html" class="hover:text-ibm-blue transition">Biodata</a>
+            <a href="contact_us.html" class="text-ibm-blue font-bold transition">Contact Us</a>
+            <a href="posts.html" class="hover:text-ibm-blue transition">Posts</a>
+            <a href="freepage.html" class="hover:text-ibm-blue transition">Free Page</a>
+        </nav>
+        <div class="flex items-center gap-4">
+            <div class="hidden md:flex items-center gap-4">
+                <a href="#" class="text-black hover:text-ibm-blue">Log in</a>
+                <a href="#" class="bg-ibm-blue text-white px-3 py-1.5 rounded-[4px] hover:bg-ibm-hover transition">Sign up</a>
+            </div>
+            <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="lg:hidden p-2 text-ibm-dark">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white border-b border-gray-200 shadow-lg lg:hidden flex flex-col p-4 gap-4 z-50">
+            <a href="index.html" class="py-2 hover:bg-gray-50">Home</a>
+            <a href="biodata.html" class="py-2 hover:bg-gray-50">Biodata</a>
+            <a href="contact_us.html" class="font-bold text-ibm-blue py-2">Contact Us</a>
+            <a href="posts.html" class="py-2 hover:bg-gray-50">Posts</a>
+            <a href="freepage.html" class="py-2 hover:bg-gray-50">Free Page</a>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <section id="contact" class="page-section active block">
+            <div class="max-w-3xl mx-auto px-6 py-16">
+                <h2 class="text-3xl font-light mb-2 text-ibm-blue">Student Registration</h2>
+                <p class="text-gray-600 mb-10">Please complete the form below to register.</p>
+
+                <div class="bg-white p-8 md:p-10 shadow-lg border-t-4 border-ibm-blue rounded-sm">
+                    <div id="success-alert" class="hidden mb-6 bg-green-50 border border-green-200 text-green-700 px-4 py-3 rounded relative">
+                        <strong class="font-bold">Succeed!</strong> Registration data has been sent.
+                    </div>
+                    <div id="error-alert" class="hidden mb-6 bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded relative">
+                        <strong class="font-bold">Error!</strong> <span id="error-text">Please check your input.</span>
+                    </div>
+
+                    <form id="contactForm" novalidate class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-semibold mb-2 text-gray-700">Full name</label>
+                            <input type="text" id="fullname" class="ibm-input w-full p-3 bg-ibm-gray border-b-2 border-gray-300 focus:border-ibm-blue transition rounded-t-sm" placeholder="Enter full name">
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-semibold mb-2 text-gray-700">NIM</label>
+                                <input type="text" id="nim" class="ibm-input w-full p-3 bg-ibm-gray border-b-2 border-gray-300 focus:border-ibm-blue transition rounded-t-sm" placeholder="Example: 2181023">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2 text-gray-700">Email</label>
+                                <input type="email" id="email" class="ibm-input w-full p-3 bg-ibm-gray border-b-2 border-gray-300 focus:border-ibm-blue transition rounded-t-sm" placeholder="email@student.unai.edu">
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-semibold mb-2 text-gray-700">Faculty / Department</label>
+                                <select id="faculty" class="ibm-input w-full p-3 bg-ibm-gray border-b-2 border-gray-300 focus:border-ibm-blue transition rounded-t-sm cursor-pointer">
+                                    <option value="">-- Select Faculty --</option>
+                                    <option value="FTI">Fakultas Teknologi Informasi</option>
+                                    <option value="EKONOMI">Fakultas Ekonomi</option>
+                                    <option value="KEPERAWATAN">Fakultas Ilmu Keperawatan</option>
+                                    <option value="FILSAFAT">Fakultas Filsafat</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2 text-gray-700">Date of birth</label>
+                                <input type="date" id="dob" class="ibm-input w-full p-3 bg-ibm-gray border-b-2 border-gray-300 focus:border-ibm-blue transition rounded-t-sm">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-3 text-gray-700">Gender</label>
+                            <div class="flex gap-8">
+                                <label class="flex items-center gap-2 cursor-pointer group">
+                                    <input type="radio" name="gender" value="Male" class="w-5 h-5 text-ibm-blue focus:ring-ibm-blue border-gray-300">
+                                    <span class="group-hover:text-ibm-blue transition">Man</span>
+                                </label>
+                                <label class="flex items-center gap-2 cursor-pointer group">
+                                    <input type="radio" name="gender" value="Female" class="w-5 h-5 text-ibm-blue focus:ring-ibm-blue border-gray-300">
+                                    <span class="group-hover:text-ibm-blue transition">Woman</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2 text-gray-700">Mobile phone number</label>
+                            <input type="text" id="phone" class="ibm-input w-full p-3 bg-ibm-gray border-b-2 border-gray-300 focus:border-ibm-blue transition rounded-t-sm" placeholder="08xxxxxxxxxx (Min. 10 digit)">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2 text-gray-700">Complete address</label>
+                            <textarea id="address" rows="3" class="ibm-input w-full p-3 bg-ibm-gray border-b-2 border-gray-300 focus:border-ibm-blue transition rounded-t-sm" placeholder="Enter your residential address..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-ibm-blue text-white font-bold py-4 px-6 hover:bg-ibm-hover transition duration-300 shadow-md flex justify-center items-center gap-2">
+                            Submit Registration <i data-lucide="send" class="w-4 h-4"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-ibm-dark text-white py-10 text-[14px]">
+        <div class="w-[90%] max-w-[1300px] mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-start mb-10 gap-8">
+                <div class="flex flex-col gap-4">
+                    <img src="img/Partner-logo-_-IBM.webp" alt="IBM" class="h-20 w-auto mb-2 md:mb-0 brightness-0 invert">
+                    <select class="bg-ibm-dark text-white border border-[#8d8d8d] py-3 px-4 w-[200px] text-[14px]">
+                        <option value="en">English</option>
+                        <option value="id">Bahasa Indonesia</option>
+                        <option value="es">Español</option>
+                    </select>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-10 w-full md:w-auto">
+                    <div><h3 class="font-semibold mb-4">For students</h3><ul class="space-y-2"><li><a href="#" class="hover:underline">Overview</a></li><li><a href="#" class="hover:underline">Explore learning</a></li></ul></div>
+                    <div><h3 class="font-semibold mb-4">For educators</h3><ul class="space-y-2"><li><a href="#" class="hover:underline">Overview</a></li><li><a href="#" class="hover:underline">Course catalog</a></li></ul></div>
+                    <div><h3 class="font-semibold mb-4">Support</h3><ul class="space-y-2"><li><a href="#" class="hover:underline">FAQ</a></li><li><a href="#" class="hover:underline">Contact us</a></li></ul></div>
+                </div>
+            </div>
+            <hr class="border-t border-[#525252] my-10">
+            <div class="flex flex-col md:flex-row gap-5 text-sm">
+                <a href="#" class="hover:underline">Contact</a><a href="#" class="hover:underline">Privacy</a><a href="#" class="hover:underline">Terms of use</a>
+                <span class="ml-auto text-gray-400">&copy; 2025 IBM SkillsBuild Project</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        const form = document.getElementById('contactForm');
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const fullname = document.getElementById('fullname').value.trim();
+            const nim = document.getElementById('nim').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const faculty = document.getElementById('faculty').value;
+            const dob = document.getElementById('dob').value;
+            const phone = document.getElementById('phone').value.trim();
+            const address = document.getElementById('address').value.trim();
+            const gender = document.querySelector('input[name="gender"]:checked');
+            
+            let errors = [];
+            if(!fullname) errors.push("Full Name is required.");
+            if(!nim) errors.push("NIM must be filled in.");
+            if(!email) errors.push("Email is required.");
+            if(!faculty) errors.push("Faculty must be selected.");
+            if(!dob) errors.push("Date of Birth is required.");
+            if(!address) errors.push("Address is mandatory.");
+            if(!gender) errors.push("Gender must be selected.");
+
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if(email && !emailPattern.test(email)) errors.push("Invalid Email Format.");
+
+            if(!phone) {
+                errors.push("Mobile number is required.");
+            } else {
+                if(isNaN(phone)) errors.push("Mobile number must be in numbers.");
+                else if(phone.length < 10) errors.push("Mobile phone number must be at least 10 digits.");
+            }
+
+            const successAlert = document.getElementById('success-alert');
+            const errorAlert = document.getElementById('error-alert');
+            const errorText = document.getElementById('error-text');
+
+            if(errors.length > 0) {
+                successAlert.classList.add('hidden');
+                errorAlert.classList.remove('hidden');
+                errorText.innerHTML = errors.join("<br>");
+                errorAlert.scrollIntoView({behavior: 'smooth', block: 'center'});
+            } else {
+                errorAlert.classList.add('hidden');
+                successAlert.classList.remove('hidden');
+                successAlert.scrollIntoView({behavior: 'smooth', block: 'center'});
+                form.reset();
+                setTimeout(() => { successAlert.classList.add('hidden'); }, 5000);
+            }
+        });
+    </script>
+</body>
+</html>

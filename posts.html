@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posts API - IBM SkillsBuild Project</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['"IBM Plex Sans"', 'sans-serif'] },
+                    colors: {
+                        ibm: { blue: '#0f62fe', dark: '#161616', gray: '#f4f4f4', hover: '#0353e9', tag: '#e0f6ff' }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-ibm-dark flex flex-col min-h-screen">
+
+    <header class="flex justify-between items-center py-0 px-6 md:px-10 border-b border-gray-200 bg-white sticky top-0 z-50">
+        <img src="img/Partner-logo-_-IBM.webp" alt="IBM Logo" class="h-20 w-auto">
+        <nav class="hidden lg:flex gap-8 text-[0.95rem]">
+            <a href="index.html" class="hover:text-ibm-blue transition">Home</a>
+            <a href="biodata.html" class="hover:text-ibm-blue transition">Biodata</a>
+            <a href="contact_us.html" class="hover:text-ibm-blue transition">Contact Us</a>
+            <a href="posts.html" class="text-ibm-blue font-bold transition">Posts</a>
+            <a href="freepage.html" class="hover:text-ibm-blue transition">Free Page</a>
+        </nav>
+        <div class="flex items-center gap-4">
+            <div class="hidden md:flex items-center gap-4">
+                <a href="#" class="text-black hover:text-ibm-blue">Log in</a>
+                <a href="#" class="bg-ibm-blue text-white px-3 py-1.5 rounded-[4px] hover:bg-ibm-hover transition">Sign up</a>
+            </div>
+            <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="lg:hidden p-2 text-ibm-dark">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white border-b border-gray-200 shadow-lg lg:hidden flex flex-col p-4 gap-4 z-50">
+            <a href="index.html" class="py-2 hover:bg-gray-50">Home</a>
+            <a href="biodata.html" class="py-2 hover:bg-gray-50">Biodata</a>
+            <a href="contact_us.html" class="py-2 hover:bg-gray-50">Contact Us</a>
+            <a href="posts.html" class="font-bold text-ibm-blue py-2">Posts</a>
+            <a href="freepage.html" class="py-2 hover:bg-gray-50">Free Page</a>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <section id="posts" class="page-section active block">
+            <div class="max-w-4xl mx-auto px-6 py-16">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-light mb-2">Data Posts (Fetch API)</h2>
+                    <p class="text-gray-500">Fetching data from<code>jsonplaceholder.typicode.com/posts/49</code></p>
+                </div>
+                <div id="api-result" class="min-h-[300px] flex items-center justify-center">
+                    <div class="text-center text-ibm-blue animate-pulse">
+                        <i data-lucide="loader-2" class="w-12 h-12 mx-auto mb-2 animate-spin"></i>
+                        <p class="font-semibold">waiting for data...</p>
+                    </div>
+                </div>
+                <div class="mt-8 p-4 bg-blue-50 border border-blue-100 rounded text-sm text-blue-800 flex items-start gap-2">
+                    <i data-lucide="info" class="w-5 h-5 flex-shrink-0 mt-0.5"></i>
+                    <p>This page demonstrates asynchronous data retrieval. The Post ID is adjusted to the last 2 digits of the NIM (49).</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-ibm-dark text-white py-10 text-[14px]">
+        <div class="w-[90%] max-w-[1300px] mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-start mb-10 gap-8">
+                <div class="flex flex-col gap-4">
+                    <img src="img/Partner-logo-_-IBM.webp" alt="IBM" class="h-20 w-auto mb-2 md:mb-0 brightness-0 invert">
+                    <select class="bg-ibm-dark text-white border border-[#8d8d8d] py-3 px-4 w-[200px] text-[14px]">
+                        <option value="en">English</option>
+                        <option value="id">Bahasa Indonesia</option>
+                        <option value="es">Español</option>
+                    </select>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-10 w-full md:w-auto">
+                    <div><h3 class="font-semibold mb-4">For students</h3><ul class="space-y-2"><li><a href="#" class="hover:underline">Overview</a></li><li><a href="#" class="hover:underline">Explore learning</a></li></ul></div>
+                    <div><h3 class="font-semibold mb-4">For educators</h3><ul class="space-y-2"><li><a href="#" class="hover:underline">Overview</a></li><li><a href="#" class="hover:underline">Course catalog</a></li></ul></div>
+                    <div><h3 class="font-semibold mb-4">Support</h3><ul class="space-y-2"><li><a href="#" class="hover:underline">FAQ</a></li><li><a href="#" class="hover:underline">Contact us</a></li></ul></div>
+                </div>
+            </div>
+            <hr class="border-t border-[#525252] my-10">
+            <div class="flex flex-col md:flex-row gap-5 text-sm">
+                <a href="#" class="hover:underline">Contact</a><a href="#" class="hover:underline">Privacy</a><a href="#" class="hover:underline">Terms of use</a>
+                <span class="ml-auto text-gray-400">&copy; 2025 IBM SkillsBuild Project</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        async function fetchPostData() {
+            const container = document.getElementById('api-result');
+            
+            // NIM suffix diset ke 49
+            const nimSuffix = "49"; 
+            
+            const url = `https://jsonplaceholder.typicode.com/posts/${nimSuffix}`;
+            try {
+                const response = await fetch(url);
+                if (!response.ok) throw new Error("Gagal terhubung ke API");
+                const post = await response.json();
+                
+                setTimeout(() => {
+                    container.innerHTML = `
+                        <div class="bg-white border border-gray-200 shadow-xl max-w-2xl w-full overflow-hidden rounded-sm transition transform hover:-translate-y-1 hover:shadow-2xl">
+                            <div class="bg-ibm-blue p-6 text-white flex justify-between items-center">
+                                <span class="font-bold text-lg">POST #${post.id}</span>
+                                <span class="bg-white/20 px-2 py-1 text-xs rounded">JSONPlaceholder</span>
+                            </div>
+                            <div class="p-8">
+                                <h3 class="text-2xl font-bold text-ibm-dark mb-4 capitalize leading-tight">${post.title}</h3>
+                                <div class="w-12 h-1 bg-ibm-blue mb-6"></div>
+                                <p class="text-gray-600 text-lg leading-relaxed">${post.body}</p>
+                                <div class="mt-8 pt-6 border-t border-gray-100 flex items-center text-sm text-gray-400">
+                                    <span>User ID: ${post.userId}</span>
+                                </div>
+                            </div>
+                        </div>`;
+                    lucide.createIcons();
+                }, 800);
+            } catch (error) {
+                container.innerHTML = `<div class="text-red-600 font-bold p-6 bg-red-50 border border-red-200 rounded">Gagal mengambil data: ${error.message}</div>`;
+            }
+        }
+        
+        document.addEventListener('DOMContentLoaded', fetchPostData);
+    </script>
+</body>
+</html>
